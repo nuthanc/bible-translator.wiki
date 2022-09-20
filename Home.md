@@ -1,6 +1,7 @@
 Welcome to the bible-translator wiki!
 
-verse_ngrx branch: For multiple verses support
+* verse_ngrx branch: For multiple verses support
+* master branch: Initial single verse support and without ngrx
 
 ### Steps to deploy
 
